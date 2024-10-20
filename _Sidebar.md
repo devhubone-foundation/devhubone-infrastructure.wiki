@@ -1,18 +1,18 @@
-# Table of contents/Съдържание
+# Contents/Съдържание
 
-## English
+**\[EN\]**
 
 - [[Home|Home]]
 
 - Resources
 
-  - [[Terraform-Infrastructure-Provisioning|Terrafom Infrastructure Provisioning]]
+  - [[Terraform Infrastructure Provisioning|Terrafom Infrastructure Provisioning]]
 
 ---
 
-## Български
+**\[BG\]**
 
-- [[Home|Начало]]
+- [[Начало|Home]]
 
 - Ресурси
 
