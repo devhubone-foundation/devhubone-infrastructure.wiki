@@ -6,7 +6,7 @@
 
 - Resources
 
-  - [[Terraform Infrastructure Provisioning|Terrafom Infrastructure Provisioning]]
+  - [[Terraform Infrastructure Provisioning|Terraform Infrastructure Provisioning]]
 
 ---
 
